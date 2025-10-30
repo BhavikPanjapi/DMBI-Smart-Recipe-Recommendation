@@ -1,0 +1,7 @@
+- [x] Create requirements.txt with necessary packages
+- [x] Implement Streamlit dashboard in frontend/app.py: load data, display popularity chart, train model, allow ingredient input for prediction
+- [x] Add bar chart for top 10 recipes by popularity in backend/utils.py
+- [x] Add pie chart for cuisine distribution in backend/utils.py
+- [x] Add bar chart for most common ingredients in backend/utils.py
+- [x] Update frontend/app.py to display the new visualizations
+- [ ] Test the updated dashboard

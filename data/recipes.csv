@@ -1,0 +1,11 @@
+recipe_id,recipe_name,cuisine,ingredients,popularity
+1,Tomato Toast,Continental,tomato;bread;butter;salt,120
+2,Grilled Cheese Sandwich,Continental,bread;cheese;butter,230
+3,Omelette,Continental,eggs;milk;salt;pepper;butter,340
+4,Tomato Omelette,Continental,eggs;tomato;onion;salt;pepper,80
+5,French Toast,Continental,bread;eggs;milk;butter;sugar,150
+6,Egg Sandwich,Continental,bread;eggs;mayonnaise;lettuce;salt,200
+7,Pasta with Tomato Sauce,Italian,pasta;tomato;garlic;olive_oil;salt,310
+8,Bruschetta,Italian,bread;tomato;garlic;olive_oil;basil,95
+9,Cheese Omelette,Continental,eggs;cheese;butter;salt,180
+10,Tomato Salad,Continental,tomato;onion;olive_oil;salt;pepper,220
